@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <HorizontalScrollView
+        android:id="@+id/bottom_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@android:color/transparent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="15dp"
+            android:paddingTop="10dp"
+            android:paddingEnd="15dp"
+            android:paddingBottom="10dp">
+
+            <!-- Camera -->
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="35dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/round_bottombutton"
+                android:contentDescription="Camera"
+                android:padding="11dp"
+                android:src="@drawable/ic_camera" />
+
+            <!-- Sparkle -->
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="35dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/round_bottombutton"
+                android:contentDescription="Sparkle"
+                android:padding="10dp"
+                android:src="@drawable/ic_sparkle" />
+
+            <!-- GIF -->
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="35dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="1dp"
+                android:contentDescription="GIF"
+                android:src="@drawable/ic_gif" />
+
+            <!-- Tag -->
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="35dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/round_bottombutton"
+                android:contentDescription="Tag"
+                android:padding="10dp"
+                android:src="@drawable/ic_tag" />
+
+            <!-- Mention -->
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="35dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/round_bottombutton"
+                android:contentDescription="Mention"
+                android:padding="10dp"
+                android:src="@drawable/ic_mention" />
+
+            <!-- Location -->
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="35dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/round_bottombutton"
+                android:contentDescription="Location"
+                android:padding="10dp"
+                android:src="@drawable/ic_maps" />
+
+            <!-- Chart -->
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="35dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/round_bottombutton"
+                android:contentDescription="Chart"
+                android:padding="9dp"
+                android:src="@drawable/ic_chart" />
+
+            <!-- Microphone -->
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="35dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/round_bottombutton"
+                android:contentDescription="Microphone"
+                android:padding="9dp"
+                android:src="@drawable/ic_mic" />
+        </LinearLayout>
+    </HorizontalScrollView>
+</RelativeLayout>

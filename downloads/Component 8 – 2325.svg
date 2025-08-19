@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="23.112" height="19.15" viewBox="0 0 23.112 19.15">
+  <g id="Component_8_2325" data-name="Component 8 – 2325" transform="translate(1.364 0.7)">
+    <line id="Line_21" data-name="Line 21" x1="0.316" y2="20.351" transform="translate(14.39 2.473) rotate(45)" fill="none" stroke="#333" stroke-linecap="round" stroke-width="1.9"/>
+    <line id="Line_22" data-name="Line 22" y2="9.125" transform="translate(14.449 6.892) rotate(90)" fill="none" stroke="#333" stroke-linecap="round" stroke-width="1.9"/>
+    <line id="Line_26" data-name="Line 26" y2="2.754" transform="translate(21.048 1.384) rotate(90)" fill="none" stroke="#333" stroke-linecap="round" stroke-width="1.4"/>
+    <line id="Line_28" data-name="Line 28" transform="translate(18.175 6.596) rotate(90)" fill="none" stroke="#333" stroke-linecap="round" stroke-width="1.9"/>
+    <line id="Line_24" data-name="Line 24" y2="9.125" transform="translate(9.899 11.61) rotate(180)" fill="none" stroke="#333" stroke-linecap="round" stroke-width="1.9"/>
+    <line id="Line_25" data-name="Line 25" y2="2.754" transform="translate(19.678 2.754) rotate(180)" fill="none" stroke="#333" stroke-linecap="round" stroke-width="1.4"/>
+    <line id="Line_23" data-name="Line 23" y2="11.171" transform="translate(14.034 10.806) rotate(135)" fill="none" stroke="#333" stroke-linecap="round" stroke-width="1.9"/>
+    <g id="Ellipse_42" data-name="Ellipse 42" transform="translate(9.906 4.898) rotate(45)" fill="#333" stroke="#fff" stroke-width="1.4">
+      <circle cx="1.396" cy="1.396" r="1.396" stroke="none"/>
+      <circle cx="1.396" cy="1.396" r="2.096" fill="none"/>
+    </g>
+  </g>
+</svg>

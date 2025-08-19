@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12" height="16" viewBox="0 0 12 16">
+  <g id="Group_6539" data-name="Group 6539" transform="translate(-11 -8.809)">
+    <g id="Rectangle_1082" data-name="Rectangle 1082" transform="translate(11 8.809)" fill="#333" stroke="#333" stroke-width="1">
+      <rect width="2" height="4" rx="0.5" stroke="none"/>
+      <rect x="0.5" y="0.5" width="1" height="3" fill="none"/>
+    </g>
+    <g id="Rectangle_1083" data-name="Rectangle 1083" transform="translate(21 8.809)" fill="#333" stroke="#333" stroke-width="1">
+      <rect width="2" height="4" rx="0.5" stroke="none"/>
+      <rect x="0.5" y="0.5" width="1" height="3" fill="none"/>
+    </g>
+    <g id="Rectangle_1077" data-name="Rectangle 1077" transform="translate(16 20.809)" fill="#333" stroke="#333" stroke-width="1">
+      <rect width="2" height="4" rx="0.5" stroke="none"/>
+      <rect x="0.5" y="0.5" width="1" height="3" fill="none"/>
+    </g>
+    <g id="Rectangle_1085" data-name="Rectangle 1085" transform="translate(16 8.809)" fill="#333" stroke="#333" stroke-width="1">
+      <rect width="2" height="10" rx="0.5" stroke="none"/>
+      <rect x="0.5" y="0.5" width="1" height="9" fill="none"/>
+    </g>
+    <g id="Rectangle_1084" data-name="Rectangle 1084" transform="translate(23 24.809) rotate(180)" fill="#333" stroke="#333" stroke-width="1">
+      <rect width="2" height="10" rx="0.5" stroke="none"/>
+      <rect x="0.5" y="0.5" width="1" height="9" fill="none"/>
+    </g>
+    <g id="Rectangle_1086" data-name="Rectangle 1086" transform="translate(13 24.809) rotate(180)" fill="#333" stroke="#333" stroke-width="1">
+      <rect width="2" height="10" rx="0.5" stroke="none"/>
+      <rect x="0.5" y="0.5" width="1" height="9" fill="none"/>
+    </g>
+  </g>
+</svg>

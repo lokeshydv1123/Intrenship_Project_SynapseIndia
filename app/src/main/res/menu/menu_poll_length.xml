@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/poll_1_day" android:title="1 day" />
+    <item android:id="@+id/poll_3_days" android:title="3 days" />
+    <item android:id="@+id/poll_7_days" android:title="7 days" />
+    <item android:id="@+id/poll_2_weeks" android:title="2 weeks" />
+</menu>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_height="match_parent"
+        android:layout_width="match_parent"
+        tools:context=".ui.CreateJoyActivity">
+
+        <!-- Top bar -->
+        <RelativeLayout
+            android:id="@+id/rl_top"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/img_phone"
+                android:layout_width="13sp"
+                android:layout_height="13sp"
+                android:layout_marginStart="17sp"
+                android:layout_marginTop="25sp"
+                android:layout_gravity="center"
+                android:contentDescription="@string/joyers"
+                android:src="@drawable/cross_create" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:lineHeight="29dp"
+                android:text="Create Post"
+                android:layout_marginTop="17sp"
+                android:textColor="@color/light_black"
+                android:textStyle="bold"
+                android:textSize="24sp" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_alignParentEnd="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="15dp"
+                android:gravity="center"
+                android:layout_marginTop="22sp"
+                android:layout_marginBottom="22sp"
+                android:textStyle="bold"
+                android:text="@string/drafts"
+                android:textColor="@color/golden"
+                android:textSize="16sp" />
+        </RelativeLayout>
+
+        <!-- Top divider -->
+        <View
+            android:layout_below="@+id/rl_top"
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@color/gery_light" />
+
+        <!-- Profile RecyclerView -->
+
+
+        <!-- Centered "Let's Joy" text and emoji -->
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_profiles"
+            android:layout_width="wrap_content"
+            android:layout_height="170dp"
+            android:layout_below="@+id/rl_top"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            tools:listitem="@layout/createjoy_card_items" />
+
+        <LinearLayout
+            android:layout_centerInParent="true"
+            android:layout_marginTop="-25px"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineHeight="29dp"
+                android:text="@string/lets_joy"
+                android:textColor="@color/light_black"
+                android:textStyle="bold"
+                android:alpha="0.35"
+                android:textSize="50sp" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="48dp"
+                android:layout_marginStart="20sp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                android:contentDescription="@string/joyers"
+                android:src="@drawable/smilie" />
+        </LinearLayout>
+
+        <!-- Bottom toolbar section -->
+        <RelativeLayout
+            android:layout_alignParentBottom="true"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Dashed line above icons -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="3dp"
+                android:layout_marginStart="17dp"
+                android:layout_marginEnd="13dp"
+                android:background="@drawable/dashed_line" />
+
+            <!-- Bottom toolbar icons -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_bottom_item"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginBottom="21dp"
+                android:orientation="horizontal"
+                tools:listitem="@layout/createjoy_bottom_items" />
+        </RelativeLayout>
+
+        <!-- Red bottom strip -->
+        <View
+            android:id="@+id/bottom_red_strip"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:layout_alignParentBottom="true"
+            android:background="#FF0000" />
+
+
+
+    </RelativeLayout>
+</layout>

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:focusableInTouchMode="true"
+    android:layout_height="match_parent"
+    tools:context=".PollSelection">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/white">
+
+
+        <!-- Ask a Question EditText -->
+        <EditText
+            android:id="@+id/edtQuestion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="20dp"
+            android:background="@null"
+            android:gravity="bottom"
+            android:hint="@string/ask_question"
+            android:inputType="textMultiLine"
+            android:textColor="@color/light_black"
+            android:textSize="16sp" />
+
+        <!-- Options Container: holds all option views -->
+        <!-- New wrapper for all options-related layouts -->
+        <LinearLayout
+            android:id="@+id/optionsBlock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_below="@id/edtQuestion"
+            android:layout_marginTop="11dp">
+
+            <!-- Options Container: holds all option views -->
+            <LinearLayout
+                android:id="@+id/optionsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp">
+
+                <!-- Default Option 1 -->
+                <RelativeLayout
+                    android:id="@+id/relOption1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/optionbox"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <EditText
+                        android:id="@+id/edtOption1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="60dp"
+                        android:layout_centerVertical="true"
+                        android:maxLines="1"
+                        android:hint="Option 1"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/tvCharCount1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentTop="true"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="7dp"
+                        android:text="25"
+                        android:textSize="12sp"
+                        android:textColor="#888888" />
+                </RelativeLayout>
+
+
+                <!-- Default Option 2 -->
+                <RelativeLayout
+                    android:id="@+id/relOption2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:focusable="true"
+                    android:background="@drawable/optionbox">
+
+                    <EditText
+                        android:id="@+id/edtOption2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="60dp"
+                        android:layout_centerVertical="true"
+                        android:maxLines="1"
+                        android:hint="Option 2"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/tvCharCount2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentTop="true"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="7dp"
+                        android:text="25"
+                        android:textSize="12sp"
+                        android:textColor="#888888" />
+                </RelativeLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <!-- Poll Length Section -->
+        <RelativeLayout
+            android:id="@+id/pollLengthSection"
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:layout_below="@id/optionsBlock"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:id="@+id/PollLength"
+                android:text="@string/poll_length"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textFontWeight="500"/>
+
+            <TextView
+                android:id="@+id/textPollLength"
+                android:layout_width="wrap_content"
+                android:layout_height="25dp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="92dp"
+                android:background="@drawable/bg_rounded_button"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="12dp"
+                android:text="@string/_1_day"
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:drawablePadding="10dp"
+                android:clickable="true"
+                android:focusable="true"
+                app:drawableEndCompat="@drawable/arrowdown_lite" />
+
+
+            <ImageView
+                android:id="@+id/btnRemoveOptions"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_centerVertical="true"
+                android:layout_toLeftOf="@+id/btnAddOption"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/black_background_circle"
+                android:padding="7dp"
+                android:src="@drawable/close_2" />
+
+            <ImageView
+                android:id="@+id/btnAddOption"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_centerVertical="true"
+                android:layout_alignParentRight="true"
+                android:background="@drawable/golden_circle"
+                android:padding="6dp"
+                android:src="@drawable/add_white" />
+        </RelativeLayout>
+
+
+    </RelativeLayout>
+</FrameLayout>

@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <RelativeLayout
+        android:id="@+id/rl_top"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/left_arrow"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:layout_marginStart="15sp"
+            android:layout_centerVertical="true"
+            android:contentDescription="@string/joyers"
+            android:src="@drawable/left_arrow" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="@string/id_sara"
+                android:textColor="@color/light_black"
+                android:textSize="22sp"/>
+
+            <ImageView
+                android:layout_width="14dp"
+                android:layout_height="10dp"
+                android:layout_marginTop="28dp"
+                android:layout_marginStart="8dp"
+                android:src="@drawable/arrowdown_lite"/>
+
+        </LinearLayout>
+
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="40dp"
+            android:layout_height="25dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="22sp"
+            android:layout_marginEnd="15dp"
+            android:layout_marginBottom="22sp"
+            android:gravity="center"
+            android:src="@drawable/three_dots_golden"
+            android:textColor="@color/golden"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_below="@+id/rl_top"
+        android:layout_height="120dp"
+        android:id="@+id/wide_pic"
+        android:orientation="horizontal"
+        android:background="@drawable/golden_background">
+
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@+id/rl_center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="163dp"
+        android:layout_marginStart="23dp">
+
+        <ImageView
+            android:layout_width="118dp"
+            android:layout_height="118dp"
+            android:id="@+id/profile_image"
+            android:background="@drawable/blue_border_circle"
+            android:padding="3dp"
+            android:src="@drawable/girl_pic2" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_marginStart="83dp"
+            android:layout_marginTop="93dp"
+            android:layout_marginEnd="10dp"
+            app:cardCornerRadius="100dp">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:padding="3dp"
+                android:src="@drawable/refresh" />
+
+        </androidx.cardview.widget.CardView>
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/profile_info"
+        android:layout_marginStart="150dp"
+        android:layout_below="@+id/wide_pic"
+        android:layout_marginTop="10dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tv_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sara_spiegel"
+                android:textColor="#333333"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/software_developer"
+                android:textColor="#D69E3A"
+                android:textStyle="bold"
+                android:textSize="12sp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/new_york"
+            android:gravity="center_vertical"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#7A7A7A"
+                android:text="@string/new_york"
+                android:textSize="12sp"/>
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="12dp"
+                android:layout_marginStart="5dp"
+                android:src="@drawable/united_states"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_below="@+id/profile_info"
+        android:weightSum="6"
+        android:id="@+id/likes_followers"
+        android:layout_marginTop="30dp"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/likes"
+            android:layout_marginStart="20dp"
+            android:layout_weight=".7"
+            android:textSize="16sp"
+            android:textColor="@color/light_black" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/forty_five"
+            android:textStyle="bold"
+            android:layout_weight=".8"
+            android:textSize="16sp"
+            android:textColor="@color/light_black" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/following"
+            android:layout_weight="1.2"
+            android:textSize="16sp"
+            android:textColor="@color/light_black" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/onefive"
+            android:textStyle="bold"
+            android:layout_weight="1"
+            android:textSize="16sp"
+            android:textColor="@color/light_black" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/followers"
+            android:layout_weight="1.2"
+            android:textSize="16sp"
+            android:textColor="@color/light_black" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:text="@string/one_five_m"
+            android:layout_weight="1"
+            android:textSize="16sp"
+            android:textColor="@color/light_black" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/likes_followers"
+        android:layout_marginTop="30dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/black_background"
+            android:text="@string/edit_magnetics"
+            android:textColor="@color/white"
+            android:layout_marginStart="20dp"
+            android:paddingVertical="10dp"
+            android:paddingHorizontal="20dp"/>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="64dp"
+            android:layout_gravity="center_vertical"
+            android:src="@drawable/mail__1_"/>
+
+        <ImageView
+            android:layout_width="25dp"
+            android:layout_height="28dp"
+            android:layout_marginStart="24dp"
+            android:layout_gravity="center_vertical"
+            android:src="@drawable/bell_svgrepo_com"/>
+
+        <ImageView
+            android:layout_width="25dp"
+            android:layout_height="35dp"
+            android:layout_marginStart="24dp"
+            android:layout_gravity="center_vertical"
+            android:src="@drawable/ic_save"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

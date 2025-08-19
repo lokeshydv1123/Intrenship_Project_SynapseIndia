@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="17.4" height="15.741" viewBox="0 0 17.4 15.741">
+  <g id="Group_6540" data-name="Group 6540" transform="translate(-8.8 -9.629)">
+    <g id="Group_603" data-name="Group 603" transform="translate(-277 -202)">
+      <line id="Line_54" data-name="Line 54" x2="16" transform="translate(286.5 214.854)" fill="none" stroke="#333" stroke-linecap="round" stroke-width="1.4"/>
+      <g id="Ellipse_71" data-name="Ellipse 71" transform="translate(294 211.629)" fill="#ededed" stroke="#333" stroke-linecap="round" stroke-width="1">
+        <circle cx="3.25" cy="3.25" r="3.25" stroke="none"/>
+        <circle cx="3.25" cy="3.25" r="2.75" fill="none"/>
+      </g>
+    </g>
+    <g id="Group_604" data-name="Group 604" transform="translate(-277 -200)">
+      <line id="Line_55" data-name="Line 55" x1="16" transform="translate(286.5 222.147)" fill="none" stroke="#333" stroke-linecap="round" stroke-width="1.4"/>
+      <g id="Ellipse_72" data-name="Ellipse 72" transform="translate(295.5 225.371) rotate(180)" fill="#ededed" stroke="#333" stroke-linecap="round" stroke-width="1">
+        <circle cx="3.25" cy="3.25" r="3.25" stroke="none"/>
+        <circle cx="3.25" cy="3.25" r="2.75" fill="none"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/joyline_bar"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="35dp"
+    android:gravity="center_vertical"
+    android:background="#F0EDED">
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/joy_line"
+        android:layout_weight="1"
+        android:textColor="#333333"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginStart="15dp"/>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="0.48"
+        android:layout_height="28dp">
+
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_vertical"
+            android:padding="8dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/background_circle_grey"
+            android:src="@drawable/equalizer_2"/>
+
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_vertical"
+            android:padding="8dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/background_circle_grey"
+            android:src="@drawable/search_img"/>
+
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_vertical"
+            android:padding="8dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/background_circle_grey"
+            android:src="@drawable/equalizer_1"/>
+
+    </LinearLayout>
+
+
+
+</LinearLayout>
