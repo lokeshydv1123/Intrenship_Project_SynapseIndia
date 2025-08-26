@@ -243,4 +243,5 @@ I Will Make This <font color="#D69E3A"><b>PLANET</b></font> a Better Place,<br/>
     <string name="save_draft">Save Draft</string>
     <string name="delete">Delete</string>
     <string name="rating">Rating :</string>
+    <string name="_0_00">0:00</string>
 </resources>
